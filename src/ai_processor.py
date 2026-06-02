@@ -4,12 +4,15 @@ Handles all communication with the local Ollama LLM.
 """
 
 import requests
+import os
 import re
 import json
 from pathlib import Path
+from dotenv import load_dotenv
 
+load_dotenv()
+MODEL = os.environ.get("MODEL")
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL = "qwen2.5"
 
 
 def load_persona(persona_file: str) -> str:
