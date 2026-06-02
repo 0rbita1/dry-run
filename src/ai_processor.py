@@ -4,15 +4,12 @@ Handles all communication with the local Ollama LLM.
 """
 
 import requests
-import os
 import re
 import json
 from pathlib import Path
-from dotenv import load_dotenv
 
-load_dotenv()
-MODEL = os.environ.get("MODEL")
 OLLAMA_URL = "http://localhost:11434/api/generate"
+MODEL = "qwen2.5"
 
 
 def load_persona(persona_file: str) -> str:
@@ -79,5 +76,3 @@ def extract_pdf_data(ai_response: str) -> tuple[str, dict | None]:
         print(f"  ⚠️  JSON parse error in <PDF_DATA> block: {e}")
         print(f"      Raw block was:\n{json_str[:300]}")
         return clean_text, None
-    
-    

@@ -12,19 +12,19 @@
           "id": "kg_catering",
           "name": "KG Catering Pte Ltd",
           "keywords": ["kg catering", "kg", "k g catering"],
-          "persona_file": "vendors/kg_catering.txt"
+          "persona_file": "personas/kg_catering.txt"
         },
         {
           "id": "rilassi",
           "name": "Rilassi Catering Pte Ltd",
           "keywords": ["rilassi"],
-          "persona_file": "vendors/rilassi_catering.txt"
+          "persona_file": "personas/rilassi_catering.txt"
         },
         {
           "id": "canadian_pizza",
           "name": "Canadian Pizza",
           "keywords": ["canadian pizza", "canadian"],
-          "persona_file": "vendors/canadian_pizza.txt"
+          "persona_file": "personas/canadian_pizza.txt"
         }
       ]
     },
@@ -35,19 +35,19 @@
           "id": "comfortdelgro",
           "name": "ComfortDelGro Bus Pte Ltd",
           "keywords": ["comfortdelgro", "comfort delgro", "cdg"],
-          "persona_file": "vendors/comfortdelgro.txt"
+          "persona_file": "personas/comfortdelgro.txt"
         },
         {
           "id": "hou_lee",
           "name": "Hou Lee Bus Transport Service",
           "keywords": ["hou lee", "houlee"],
-          "persona_file": "vendors/hou_lee.txt"
+          "persona_file": "personas/hou_lee.txt"
         },
         {
           "id": "st_lee",
           "name": "ST Lee Transport Pte Ltd",
           "keywords": ["st lee", "stlee"],
-          "persona_file": "vendors/st_lee.txt"
+          "persona_file": "personas/st_lee.txt"
         }
       ]
     },
@@ -58,7 +58,7 @@
           "id": "selfiebox",
           "name": "Selfiebox Pte Ltd",
           "keywords": ["selfiebox", "selfie box", "photobooth", "photo booth"],
-          "persona_file": "vendors/selfiebox.txt"
+          "persona_file": "personas/selfiebox.txt"
         },
         {
           "id": "partymojo",
@@ -70,13 +70,13 @@
             "popcorn",
             "candy floss"
           ],
-          "persona_file": "vendors/partymojo.txt"
+          "persona_file": "personas/partymojo.txt"
         },
         {
           "id": "tagtical",
           "name": "Tagtical Pte Ltd",
           "keywords": ["tagtical", "laser tag"],
-          "persona_file": "vendors/tagtical.txt"
+          "persona_file": "personas/tagtical.txt"
         },
         {
           "id": "rave_productions",
@@ -88,13 +88,13 @@
             "interactive led",
             "live scoring"
           ],
-          "persona_file": "vendors/rave_productions.txt"
+          "persona_file": "personas/rave_productions.txt"
         },
         {
           "id": "j2_terrarium",
           "name": "J2 Terrarium",
           "keywords": ["j2 terrarium", "j2", "terrarium"],
-          "persona_file": "vendors/j2_terrarium.txt"
+          "persona_file": "personas/j2_terrarium.txt"
         },
         {
           "id": "party_rental_sg",
@@ -105,13 +105,13 @@
             "smoke machine",
             "laser projector"
           ],
-          "persona_file": "vendors/party_rental_sg.txt"
+          "persona_file": "personas/party_rental_sg.txt"
         },
         {
           "id": "adpeak",
           "name": "ADPEAK Pte Ltd",
           "keywords": ["adpeak", "hiking", "hiking program"],
-          "persona_file": "vendors/adpeak.txt"
+          "persona_file": "personas/adpeak.txt"
         }
       ]
     }

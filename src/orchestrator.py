@@ -33,7 +33,11 @@ def process_eml(eml_path: Path):
     print(f"  Body preview: {email_data['body'][:120].strip()!r}")
 
     # 2. Route to category + vendor
-    route = route_email(to_address=email_data["to"])
+    route = route_email(
+        to_address=email_data["to"],
+        subject=email_data["subject"],
+        body=email_data["body"]
+    )
 
     print(f"\n  📂 Category : {route['category_label'] or 'UNKNOWN'}")
 
