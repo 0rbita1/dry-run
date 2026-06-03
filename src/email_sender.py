@@ -27,6 +27,7 @@ def send_reply(
     subject:      str,
     body_text:    str,
     vendor_name:  str,
+    reply_to:     str,
     pdf_path:     str | None = None,
 ):
     """

@@ -72,7 +72,7 @@ def process_eml(eml_path: Path):
     )
     ai_raw = query_ollama(persona, user_message)
 
-    # 5. Extract response + optional PDF data
+        # 5. Extract response + optional PDF data
     clean_response, pdf_data = extract_pdf_data(ai_raw)
 
     # 6. Prepare output paths
@@ -100,16 +100,26 @@ def process_eml(eml_path: Path):
         f"",
         clean_response,
     ]
+
+    # 8. Generate PDF only if AI produced structured data
+    pdf_path = None
     if pdf_data:
         md_lines += ["", "---", "", "> 📄 A PDF document was generated alongside this response."]
+        print(f"  🔍 vendor_id being passed to PDF: '{vendor['id']}'")
+        pdf_path = OUTPUT_DIR / f"{stem}_{timestamp}.pdf"
+        generate_quote_pdf(pdf_data, str(pdf_path), vendor_id=vendor["id"])
+    else:
+        print("  ℹ️  No PDF_DATA block in AI response — skipping PDF generation.")
+
     md_path.write_text("\n".join(md_lines), encoding="utf-8")
     print(f"  ✅ Markdown : {md_path.name}")
 
     # 8. Generate PDF if needed
     pdf_path = None
     if pdf_data:
+        print(f"  🔍 vendor_id being passed to PDF: '{vendor['id']}'")
         pdf_path = OUTPUT_DIR / f"{stem}_{timestamp}.pdf"
-        generate_quote_pdf(pdf_data, str(pdf_path))
+        generate_quote_pdf(pdf_data, str(pdf_path), vendor_id=vendor["id"])
 
     # 9. Send reply email back to the original participant
     print("  📤 Sending reply...")
@@ -119,6 +129,7 @@ def process_eml(eml_path: Path):
         subject     = email_data["subject"],
         body_text   = clean_response,
         vendor_name = vendor["name"],
+        reply_to    = email_data["to"], 
         pdf_path    = str(pdf_path) if pdf_path else None,
     )
 

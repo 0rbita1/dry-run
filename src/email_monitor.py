@@ -16,7 +16,7 @@ from email import policy
 from pathlib import Path
 from datetime import datetime
 from dotenv import load_dotenv
-from vendor_router import get_vendor_tags, load_config
+from vendor_router import get_vendor_tags, _load_config
 
 load_dotenv()
 MODEL = os.environ.get("MODEL")
@@ -27,7 +27,7 @@ IMAP_PORT     = int(os.getenv("IMAP_PORT", 993))
 USERNAME      = os.getenv("IMAP_USERNAME")
 PASSWORD      = os.getenv("IMAP_PASSWORD")
 
-WATCHED_TAGS  = set(get_vendor_tags(load_config()))
+WATCHED_TAGS  = set(get_vendor_tags(_load_config()))
 POLL_INTERVAL = 30  # seconds
 
 INPUT_DIR     = Path(__file__).parent.parent / "input"

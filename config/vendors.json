@@ -12,19 +12,40 @@
           "id": "kg_catering",
           "name": "KG Catering Pte Ltd",
           "keywords": ["kg catering", "kg", "k g catering"],
-          "persona_file": "personas/kg_catering.txt"
+          "persona_file": "personas/kg_catering.txt",
+          "branding": {
+            "display_name": "KG Catering Pte Ltd",
+            "contact": "sales@kgcatering.com.sg · +65 6123 4567",
+            "brand_color": "#8B0000",
+            "accent_color": "#CD5C5C",
+            "footer": "Quote valid for 14 days. 50% deposit required upon confirmation."
+          }
         },
         {
           "id": "rilassi",
           "name": "Rilassi Catering Pte Ltd",
           "keywords": ["rilassi"],
-          "persona_file": "personas/rilassi_catering.txt"
+          "persona_file": "personas/rilassi_catering.txt",
+          "branding": {
+            "display_name": "Rilassi Catering Pte Ltd",
+            "contact": "hello@rilassi.com.sg · +65 6234 5678",
+            "brand_color": "#6B4423",
+            "accent_color": "#C49A6C",
+            "footer": "Quote valid for 14 days. 30% deposit required to secure booking."
+          }
         },
         {
           "id": "canadian_pizza",
           "name": "Canadian Pizza",
           "keywords": ["canadian pizza", "canadian"],
-          "persona_file": "personas/canadian_pizza.txt"
+          "persona_file": "personas/canadian_pizza.txt",
+          "branding": {
+            "display_name": "Canadian Pizza",
+            "contact": "orders@canadianpizza.com.sg · +65 6345 6789",
+            "brand_color": "#C0392B",
+            "accent_color": "#E74C3C",
+            "footer": "24-hour advance notice required for Office Feast orders."
+          }
         }
       ]
     },
@@ -35,19 +56,40 @@
           "id": "comfortdelgro",
           "name": "ComfortDelGro Bus Pte Ltd",
           "keywords": ["comfortdelgro", "comfort delgro", "cdg"],
-          "persona_file": "personas/comfortdelgro.txt"
+          "persona_file": "personas/comfortdelgro.txt",
+          "branding": {
+            "display_name": "ComfortDelGro Bus Pte Ltd",
+            "contact": "charter@cdg.com.sg · +65 6535 0000",
+            "brand_color": "#003DA5",
+            "accent_color": "#4A90D9",
+            "footer": "Quote valid for 7 days. 50% deposit required upon confirmation. All coaches are LTA-compliant."
+          }
         },
         {
           "id": "hou_lee",
           "name": "Hou Lee Bus Transport Service",
           "keywords": ["hou lee", "houlee"],
-          "persona_file": "personas/hou_lee.txt"
+          "persona_file": "personas/hou_lee.txt",
+          "branding": {
+            "display_name": "Hou Lee Bus Transport Service",
+            "contact": "houlee.transport@gmail.com · +65 9111 2222",
+            "brand_color": "#1A5276",
+            "accent_color": "#2E86C1",
+            "footer": "No GST. Deposit of 30% required to confirm. Cash or PayNow accepted."
+          }
         },
         {
           "id": "st_lee",
           "name": "ST Lee Transport Pte Ltd",
           "keywords": ["st lee", "stlee"],
-          "persona_file": "personas/st_lee.txt"
+          "persona_file": "personas/st_lee.txt",
+          "branding": {
+            "display_name": "ST Lee Transport Pte Ltd",
+            "contact": "bookings@stleetransport.com.sg · +65 6456 7890",
+            "brand_color": "#154360",
+            "accent_color": "#1A8FC1",
+            "footer": "Quote valid for 7 days. 40% deposit required upon confirmation."
+          }
         }
       ]
     },
@@ -58,60 +100,92 @@
           "id": "selfiebox",
           "name": "Selfiebox Pte Ltd",
           "keywords": ["selfiebox", "selfie box", "photobooth", "photo booth"],
-          "persona_file": "personas/selfiebox.txt"
+          "persona_file": "personas/selfiebox.txt",
+          "branding": {
+            "display_name": "Selfiebox Pte Ltd",
+            "contact": "hello@selfiebox.com.sg · +65 8123 4567",
+            "brand_color": "#8E44AD",
+            "accent_color": "#BB8FCE",
+            "footer": "Quote valid for 14 days. 50% deposit required. Digital gallery delivered within 48 hours post-event."
+          }
         },
         {
           "id": "partymojo",
           "name": "PartyMojo Pte Ltd",
-          "keywords": [
-            "partymojo",
-            "party mojo",
-            "ice cream cart",
-            "popcorn",
-            "candy floss"
-          ],
-          "persona_file": "personas/partymojo.txt"
+          "keywords": ["partymojo", "party mojo", "ice cream cart", "popcorn", "candy floss"],
+          "persona_file": "personas/partymojo.txt",
+          "branding": {
+            "display_name": "PartyMojo Pte Ltd",
+            "contact": "hello@partymojo.com.sg · +65 8234 5678",
+            "brand_color": "#E67E22",
+            "accent_color": "#F0B27A",
+            "footer": "Quote valid for 14 days. 50% deposit required. Setup 30 mins before event."
+          }
         },
         {
           "id": "tagtical",
           "name": "Tagtical Pte Ltd",
           "keywords": ["tagtical", "laser tag"],
-          "persona_file": "personas/tagtical.txt"
+          "persona_file": "personas/tagtical.txt",
+          "branding": {
+            "display_name": "Tagtical Pte Ltd",
+            "contact": "missions@tagtical.com.sg · +65 8345 6789",
+            "brand_color": "#1E8449",
+            "accent_color": "#58D68D",
+            "footer": "Quote valid for 14 days. 50% deposit required. All equipment included."
+          }
         },
         {
           "id": "rave_productions",
           "name": "Rave Productions",
-          "keywords": [
-            "rave productions",
-            "rave",
-            "led floor",
-            "interactive led",
-            "live scoring"
-          ],
-          "persona_file": "personas/rave_productions.txt"
+          "keywords": ["rave productions", "rave", "led floor", "interactive led", "live scoring"],
+          "persona_file": "personas/rave_productions.txt",
+          "branding": {
+            "display_name": "Rave Productions",
+            "contact": "bookings@raveproductions.com.sg · +65 8456 7890",
+            "brand_color": "#1A1A2E",
+            "accent_color": "#E94560",
+            "footer": "Quote valid for 14 days. 50% deposit required. Setup begins 2 hours before event."
+          }
         },
         {
           "id": "j2_terrarium",
           "name": "J2 Terrarium",
           "keywords": ["j2 terrarium", "j2", "terrarium"],
-          "persona_file": "personas/j2_terrarium.txt"
+          "persona_file": "personas/j2_terrarium.txt",
+          "branding": {
+            "display_name": "J2 Terrarium",
+            "contact": "hello@j2terrarium.com.sg · +65 8567 8901",
+            "brand_color": "#1E8449",
+            "accent_color": "#A9DFBF",
+            "footer": "Quote valid for 14 days. 50% deposit required. All materials and care cards included."
+          }
         },
         {
           "id": "party_rental_sg",
           "name": "Party Rental SG LLP",
-          "keywords": [
-            "party rental",
-            "party rental sg",
-            "smoke machine",
-            "laser projector"
-          ],
-          "persona_file": "personas/party_rental_sg.txt"
+          "keywords": ["party rental", "party rental sg", "smoke machine", "laser projector"],
+          "persona_file": "personas/party_rental_sg.txt",
+          "branding": {
+            "display_name": "Party Rental SG LLP",
+            "contact": "rentals@partyrentalsg.com.sg · +65 8678 9012",
+            "brand_color": "#2C3E50",
+            "accent_color": "#F39C12",
+            "footer": "Full payment required to confirm. 20% damage deposit refunded after equipment inspection."
+          }
         },
         {
           "id": "adpeak",
           "name": "ADPEAK Pte Ltd",
           "keywords": ["adpeak", "hiking", "hiking program"],
-          "persona_file": "personas/adpeak.txt"
+          "persona_file": "personas/adpeak.txt",
+          "branding": {
+            "display_name": "ADPEAK Pte Ltd",
+            "contact": "trek@adpeak.com.sg · +65 8789 0123",
+            "brand_color": "#6E2F00",
+            "accent_color": "#D4AC0D",
+            "footer": "Quote valid for 14 days. 30% deposit required. Cancellation policy applies."
+          }
         }
       ]
     }
