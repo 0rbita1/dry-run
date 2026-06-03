@@ -18,6 +18,7 @@ from email_sender  import send_reply
 INPUT_DIR    = Path(__file__).parent.parent / "input"
 OUTPUT_DIR   = Path(__file__).parent.parent / "output"
 PROJECT_ROOT = Path(__file__).parent.parent
+PROCESSED_DIR = PROJECT_ROOT / "input" / "processed"
 
 
 def process_eml(eml_path: Path):
@@ -33,11 +34,7 @@ def process_eml(eml_path: Path):
     print(f"  Body preview: {email_data['body'][:120].strip()!r}")
 
     # 2. Route to category + vendor
-    route = route_email(
-        to_address=email_data["to"],
-        subject=email_data["subject"],
-        body=email_data["body"]
-    )
+    route = route_email(to_address=email_data["to"])
 
     print(f"\n  📂 Category : {route['category_label'] or 'UNKNOWN'}")
 
@@ -105,7 +102,7 @@ def process_eml(eml_path: Path):
     ]
     if pdf_data:
         md_lines += ["", "---", "", "> 📄 A PDF document was generated alongside this response."]
-    md_path.write_text("\n".join(md_lines))
+    md_path.write_text("\n".join(md_lines), encoding="utf-8")
     print(f"  ✅ Markdown : {md_path.name}")
 
     # 8. Generate PDF if needed
@@ -137,7 +134,8 @@ def _write_error_md(eml_path: Path, email_data: dict, reason: str):
         f"**File:** `{eml_path.name}`  \n"
         f"**To:** {email_data['to']}  \n"
         f"**From:** {email_data['from']}  \n"
-        f"**Reason:** {reason}\n"
+        f"**Reason:** {reason}\n",
+        encoding="utf-8",
     )
     print(f"  📄 Error report: {md_path.name}")
 
@@ -156,7 +154,6 @@ def main():
             sys.exit(0)
         for eml_file in eml_files:
             process_eml(eml_file)
-
 
 if __name__ == "__main__":
     main()
