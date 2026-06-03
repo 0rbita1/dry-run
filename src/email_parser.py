@@ -144,4 +144,5 @@ def parse_eml(filepath: str) -> dict:
         "subject":      decode_header_value(msg.get("Subject", "(No Subject)")),
         "date":         msg.get("Date", ""),
         "body":         extract_plain_text(msg),
+        "message_id":   msg.get("Message-ID", "").strip(),
     }

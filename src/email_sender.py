@@ -28,6 +28,7 @@ def send_reply(
     body_text:    str,
     vendor_name:  str,
     reply_to:     str,
+    message_id:   str = "",
     pdf_path:     str | None = None,
 ):
     """
@@ -45,6 +46,7 @@ def send_reply(
     msg["From"]    = f"{vendor_name} <{USERNAME}>"
     msg["To"]      = f"{to_name} <{to_address}>" if to_name else to_address
     msg["Subject"] = f"Re: {subject}" if not subject.startswith("Re:") else subject
+    msg["Reply-To"] = reply_to
 
     # Plain text body
     msg.attach(MIMEText(body_text, "plain", "utf-8"))

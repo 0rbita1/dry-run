@@ -130,6 +130,7 @@ def process_eml(eml_path: Path):
         body_text   = clean_response,
         vendor_name = vendor["name"],
         reply_to    = email_data["to"], 
+        message_id  = email_data["message_id"],
         pdf_path    = str(pdf_path) if pdf_path else None,
     )
 
